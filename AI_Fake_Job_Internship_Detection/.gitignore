@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+fake_job_detection.db
+uploads/
